@@ -76,6 +76,10 @@ Check which account a slot is signed in to with `claude auth status` (add `CLAUD
 - **Antigravity:** asks the CLI with `agy -p /usage --output-format json`, in an empty temporary folder. The app never sees Antigravity credentials. If agy ever reports that this check ran a model turn, the app stops checking until you choose Check Again, so it cannot spend the quota it reports.
 - Nothing is logged, written to disk, or sent anywhere else. All the apps use undocumented endpoints or CLI output, so a CLI update could break them. If that happens, the item shows `!` and the menu explains why.
 
+## Team dashboard (optional)
+
+`reporter/` can send the same numbers to a team dashboard every 30 minutes: percentages, reset times and status codes only, never a login or token. See [reporter/README.md](reporter/README.md).
+
 ## Troubleshooting
 
 | Symptom | Fix |
