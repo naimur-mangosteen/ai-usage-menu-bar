@@ -17,6 +17,10 @@ This repo contains three macOS menu-bar apps: `claude-usage/` (Claude Code), `co
 4. Verify that `pgrep -x ClaudeUsage` (and `CodexUsage`, `AntigravityUsage` for the targets installed) shows a running process, and that `~/Applications/Claude\ Usage.app/Contents/MacOS/ClaudeUsage --login-status` prints status `1` (enabled).
 5. Tell the user how to read the label: `badge 5h%/weekly%·time-to-weekly-reset` (Antigravity shows its most-used group). `*` means stale, `!` means there is an issue, and clicking an item shows details.
 
+## When the user asks to report usage to a dashboard
+
+Follow `reporter/README.md`: run `reporter/install.sh --url <https address>` and let the user type the tokens themselves. Never write the dashboard address or any token into this repo (it is public). Run `python3 -I reporter/report_usage.py --self-test` after changing the reporter.
+
 ## Rules
 
 - Never print, log or copy OAuth tokens or Keychain secrets. Do not run `security find-generic-password -w` yourself.
